@@ -1,0 +1,28 @@
+/* Google Font - Poppins (आधुनिक और साफ फॉन्ट) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a1a;
+  color: #e2e8f0;
+  /* react-scroll अपने आप स्मूथ करता है, फिर भी बैकअप के लिए: */
+  scroll-behavior: smooth;
+}
+
+/* स्क्रॉलबार को थोड़ा स्टाइल दें (ऑप्शनल) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff6b35;
+  border-radius: 10px;
+}

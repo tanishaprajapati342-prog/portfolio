@@ -1,0 +1,278 @@
+/* ===============================================
+   SKILLS SECTION — DARK VIOLET THEME
+   =============================================== */
+
+.skills-section {
+  padding: 120px 8% 80px;
+  background: transparent;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.skills-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(168, 85, 247, 0.12) 0%, transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.1) 0%, transparent 55%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.skills-section .container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+.skills-subtitle {
+  font-size: 12px;
+  font-weight: 800;
+  color: #a855f7;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  display: inline-block;
+  animation: slideDown 0.6s ease;
+}
+
+.skills-title {
+  font-size: 44px;
+  font-weight: 800;
+  color: #e2e8f0;
+  margin: 0 0 15px 0;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  animation: slideDown 0.8s ease 0.1s both;
+}
+
+.skills-title span {
+  background: linear-gradient(90deg, #818cf8, #a855f7, #ec4899);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline;
+  animation: shineText 3s linear infinite;
+}
+
+@keyframes shineText {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 100% center; }
+}
+
+.skills-section .container::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+  margin: 24px auto 50px;
+  border-radius: 2px;
+  animation: slideDown 1s ease 0.2s both;
+}
+
+/* Container */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 35px;
+  text-align: left;
+  animation: fadeUp 1s ease 0.3s both;
+}
+
+/* Skill Box */
+.skill-box {
+  background: #14142e;
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1.5px solid rgba(168, 85, 247, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-box::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.15) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 0;
+}
+
+.skill-box:hover {
+  transform: translateY(-8px);
+  border-color: #a855f7;
+  box-shadow: 0 20px 50px rgba(168, 85, 247, 0.3);
+}
+
+.skill-box:hover::before {
+  opacity: 1;
+}
+
+.skill-box h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin: 0 0 24px 0;
+  padding-bottom: 14px;
+  border-bottom: 3px solid #a855f7;
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+
+.skill-box:hover h3 {
+  color: #c4b5fd;
+}
+
+/* Skill Content */
+.skill-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Skill Details */
+.skill-details {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(168, 85, 247, 0.15);
+}
+
+.skill-details:hover {
+  background: rgba(168, 85, 247, 0.1);
+  border-color: #a855f7;
+  transform: translateX(6px);
+  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.2);
+}
+
+.skill-details i {
+  font-size: 18px;
+  color: #a855f7;
+  min-width: 24px;
+  margin-top: 2px;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skill-details:hover i {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.skill-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.skill-details h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin: 0;
+  letter-spacing: -0.2px;
+}
+
+.skill-details small {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+
+/* Animations */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .skills-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .skill-box { padding: 35px; }
+  .skills-title { font-size: 38px; }
+}
+
+@media (max-width: 768px) {
+  .skills-section { padding: 100px 6% 60px; }
+  .skills-title { font-size: 32px; letter-spacing: -0.7px; }
+  .skills-subtitle { font-size: 11px; letter-spacing: 2.5px; }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .skill-box { padding: 24px; }
+  .skill-box h3 { font-size: 20px; margin-bottom: 18px; }
+  .skill-details { padding: 12px 14px; gap: 12px; }
+  .skill-details h4 { font-size: 14px; }
+  .skill-details small { font-size: 11px; }
+  .skill-details i { font-size: 16px; }
+}
+
+@media (max-width: 480px) {
+  .skills-section { padding: 80px 5% 40px; }
+  .skills-title { font-size: 26px; letter-spacing: -0.5px; }
+  .skills-subtitle { font-size: 10px; letter-spacing: 2px; }
+
+  .skills-section .container::after {
+    width: 50px;
+    margin: 16px auto 35px;
+  }
+
+  .skill-box { padding: 20px; }
+  .skill-box h3 { font-size: 18px; margin-bottom: 14px; }
+  .skill-content { gap: 12px; }
+  .skill-details { padding: 10px 12px; gap: 10px; }
+  .skill-details h4 { font-size: 13px; }
+  .skill-details small { font-size: 11px; }
+  .skill-details i { font-size: 16px; }
+}
